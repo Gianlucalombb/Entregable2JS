@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entregable 2 - Simulador Carrito</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Simulador de Carrito de Compras</h1>
+    <p>Agregá productos al carrito, visualizá el total y guardá tu compra en el navegador.</p>
+  </header>
+
+  <main class="contenedor">
+    <section class="productos">
+      <h2>Catálogo de productos</h2>
+      <div id="contenedor-productos" class="grid-productos"></div>
+    </section>
+
+    <section class="carrito">
+      <h2>Carrito</h2>
+      <div id="contenedor-carrito">
+        <p>El carrito está vacío.</p>
+      </div>
+
+      <div class="resumen">
+        <p><strong>Subtotal:</strong> $<span id="subtotal">0</span></p>
+        <p><strong>IVA (21%):</strong> $<span id="iva">0</span></p>
+        <p><strong>Total:</strong> $<span id="total">0</span></p>
+      </div>
+
+      <button id="btn-vaciar">Vaciar carrito</button>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
